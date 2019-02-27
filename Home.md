@@ -1,1 +1,1 @@
-* [[AWS Elasticsearch接続サンプルの解説|AWS Elasticsearch接続サンプルの解説]]
+* [[AWS Elasticsearch接続サンプル解説|AWS Elasticseach接続サンプル解説]]
