@@ -1,1 +1,1 @@
-* [[AWS Elasticsearch接続サンプルの解説|review-aws-es]]
+* [[AWS Elasticsearch接続サンプルの解説|AWS Elasticsearch接続サンプルの解説]]
